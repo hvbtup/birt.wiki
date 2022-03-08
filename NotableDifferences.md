@@ -3,7 +3,7 @@
 ## Bugs fixed which are not yet fixed in the official repository
 
 [Bug 519375](https://bugs.eclipse.org/bugs/show_bug.cgi?id=519375) Birt inserts an extra space in DOCX if part of the word is highlighted using an HTML tag\
-2022-03-08 Not sure if this bug still exists in official BIRT.
+2022-03-08 Added a [PR 851](https://github.com/eclipse/birt/pull/851) for this now.
 
 [Bug 565629](https://bugs.eclipse.org/bugs/show_bug.cgi?id=565629) DOCX Emitter tables are shift left with Word 2016 or newer.\
 Fixed, since the DOCX emitter now outputs Word 2016 documents by default.
